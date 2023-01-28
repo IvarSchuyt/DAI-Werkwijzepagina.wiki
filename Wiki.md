@@ -1,5 +1,7 @@
 # Analyseren
-Ik ben de analyse-fase begonnen met het maken van een [debriefing](https://github.com/IvarSchuyt/DAI-Werkwijzepagina/wiki/Debriefing).
+Ik ben de analyse-fase begonnen met het maken van een [debriefing](https://github.com/IvarSchuyt/DAI-Werkwijzepagina/wiki/Debriefing). Vervolgens keek ik naar de originele pagina die ik moest verbeteren. Hieruit haalde ik informatie zoals de verschillende kleuren en lettertypes die ik moest gaan gebruiken.
+<img src="https://user-images.githubusercontent.com/112855849/215267520-3b44d6c3-629c-42db-bbc6-9ccb60c0b988.png" width="75%" height="75%">
+
 # Ontwerpen
 ## Lofi-schetsen mobile
 <img src="https://user-images.githubusercontent.com/112855849/211543961-b875b1da-049c-4f2d-961a-8aa6c756dd91.jpg" width="400" height="800">
