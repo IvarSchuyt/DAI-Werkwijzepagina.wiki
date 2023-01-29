@@ -19,4 +19,5 @@ Ik ben de analyse-fase begonnen met het maken van een [debriefing](https://githu
 
 # Bouwen
 # Integreren
+Ik heb mijn werk via github pages online gezet. Aan het einde van deze sprint begon ik met het sluiten van issues via commit messages.
 # Testen
