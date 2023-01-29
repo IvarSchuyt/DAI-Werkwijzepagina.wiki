@@ -1,5 +1,5 @@
 # Analyseren
-Ik ben de analyse-fase begonnen met het maken van een [debriefing](https://github.com/IvarSchuyt/DAI-Werkwijzepagina/wiki/Debriefing). Vervolgens keek ik naar de originele pagina die ik moest verbeteren. Hier haalde ik informatie uit zoals de verschillende kleuren en lettertypes die ik moest gaan gebruiken.
+Ik ben de analyse-fase begonnen met het maken van een [debriefing](https://github.com/IvarSchuyt/DAI-Werkwijzepagina/wiki/Debriefing). Vervolgens keek ik naar de originele pagina die ik moest verbeteren. Hier haalde ik informatie uit zoals de verschillende kleuren en lettertypes die ik moest gaan gebruiken. <br> <br>
 <img src="https://user-images.githubusercontent.com/112855849/215267520-3b44d6c3-629c-42db-bbc6-9ccb60c0b988.png" width="75%" height="75%">
 
 # Ontwerpen
