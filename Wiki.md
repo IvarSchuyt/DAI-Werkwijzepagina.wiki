@@ -20,7 +20,7 @@ Ik ben de analyse-fase begonnen met het maken van een [debriefing](https://githu
 # Bouwen
 
 Ik begon het (mobile first) bouwen van de website door eerst het 'geraamte' te maken. Hiermee bedoel ik dat ik eerst de nav, header, main en footer op de juiste plek zette zodat ik daarna de content makkelijk op de goede plek kon zetten. Om alles netjes neer te zetten heb ik vooral met flexbox, padding en margin gebruikt. <br> <br>
-![image](https://user-images.githubusercontent.com/112855849/215320241-fc5215c8-c8a7-4e32-a929-238cb59f9546.png) <br>
+![image](https://user-images.githubusercontent.com/112855849/215320241-fc5215c8-c8a7-4e32-a929-238cb59f9546.png) <br> <br>
 Ik heb twee interacties toegevoegd aan de site. Om deze te laten werken heb ik gebruik gemaakt van JavaScript, buttons en keyframe-animaties. <br> <br>
 ![image](https://user-images.githubusercontent.com/112855849/215320354-6a86f477-a4b9-4725-b72a-7d5497e4c03f.png)
 ![image](https://user-images.githubusercontent.com/112855849/215320344-93b17cf6-72b0-46c9-b862-4cceba4fdd93.png)
@@ -28,3 +28,8 @@ Ik heb twee interacties toegevoegd aan de site. Om deze te laten werken heb ik g
 # Integreren
 Ik heb mijn werk via github pages online gezet. Aan het einde van deze sprint begon ik met het sluiten van issues via commit messages.
 # Testen
+Ik heb mijn website regelmatig op mijn laptop getest. Dit deed ik vooral door het resizen van van browser, en het validaten van mijn code. Ook heb ik af en toe kleurcontrasten getest om de accessibility te verbeteren
+
+
+<img src="https://user-images.githubusercontent.com/112855849/215320641-01f0305b-5daa-4c89-861c-f0e711f144ac.jpg" width="400" height="800">
+
