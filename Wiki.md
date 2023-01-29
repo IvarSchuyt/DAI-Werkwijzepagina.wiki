@@ -18,6 +18,13 @@ Ik ben de analyse-fase begonnen met het maken van een [debriefing](https://githu
 <img src="https://user-images.githubusercontent.com/112855849/213659205-c53eafcf-9112-48b2-a4cc-5e5fdb197397.jpeg" width="75%" height="75%">
 
 # Bouwen
+
+Ik begon het (mobile first) bouwen van de website door eerst het 'geraamte' te maken. Hiermee bedoel ik dat ik eerst de nav, header, main en footer op de juiste plek zette zodat ik daarna de content makkelijk op de goede plek kon zetten. Om alles netjes neer te zetten heb ik vooral met flexbox, padding en margin gebruikt. 
+![image](https://user-images.githubusercontent.com/112855849/215320241-fc5215c8-c8a7-4e32-a929-238cb59f9546.png) <br>
+Ik heb twee interacties toegevoegd aan de site. Om deze te laten werken heb ik gebruik gemaakt van JavaScript, buttons en keyframe-animaties.
+![image](https://user-images.githubusercontent.com/112855849/215320354-6a86f477-a4b9-4725-b72a-7d5497e4c03f.png)
+![image](https://user-images.githubusercontent.com/112855849/215320344-93b17cf6-72b0-46c9-b862-4cceba4fdd93.png)
+
 # Integreren
 Ik heb mijn werk via github pages online gezet. Aan het einde van deze sprint begon ik met het sluiten van issues via commit messages.
 # Testen
