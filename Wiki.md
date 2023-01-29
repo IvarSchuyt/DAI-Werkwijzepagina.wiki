@@ -29,10 +29,9 @@ Ik heb twee interacties toegevoegd aan de site. Om deze te laten werken heb ik g
 Ik heb mijn werk via github pages online gezet. Aan het einde van deze sprint begon ik met het sluiten van issues via commit messages.
 
 # Testen
-Ik heb mijn website regelmatig op mijn laptop getest. Dit deed ik vooral door het resizen van van browser, en het validaten van mijn code. Ook heb ik af en toe kleurcontrasten getest om de accessibility te verbeteren. Op het laatste moment besefte ik me dat ik de pagina nooit op mijn telefoon had getest. Ik kwam erachter dat de buttons blauw waren op iPhone. Ik ben er nog steeds niet helemaal uit hoe dat komt dus dat is een aandachtspuntje voor de volgende opdracht.
+Ik heb mijn website regelmatig op mijn laptop getest. Dit deed ik vooral door het resizen van van browser, en het validaten van mijn code. Ook heb ik af en toe kleurcontrasten getest om de accessibility te verbeteren. Op het laatste moment besefte ik me dat ik de pagina nooit op mijn telefoon had getest. Ik kwam erachter dat de buttons blauw waren op iPhone. Ik ben er nog steeds niet helemaal uit hoe dat komt dus dat is een aandachtspuntje voor de volgende opdracht. <br><br>
 <img src="https://user-images.githubusercontent.com/112855849/215320641-01f0305b-5daa-4c89-861c-f0e711f144ac.jpg" width="400" height="800"> <br><br>
-De lighthouse-test heb ik pas na de oplevering gedaan. Achteraf gezien was dat veel te laat, omdat de uitslag een stuk beter kon. Op de mobiele site was de score 85, omdat ik de namen van mijn buttons niet duidelijk genoeg waren. De uitslag van de desktopsite was nog lager, omdat ik ook nog een image zonder alt-tekst had. Dit is iets wat ik in de toekomst eerder en vaker moet gaan doen.
-
+De lighthouse-test heb ik pas na de oplevering gedaan. Achteraf gezien was dat veel te laat, omdat de uitslag een stuk beter kon. Op de mobiele site was de score 85, omdat ik de namen van mijn buttons niet duidelijk genoeg waren. De uitslag van de desktopsite was nog lager, omdat ik ook nog een image zonder alt-tekst had. Dit is iets wat ik in de toekomst eerder en vaker moet gaan doen. <br> <br>
 ![image](https://user-images.githubusercontent.com/112855849/215331507-1d682a24-d69e-4dea-b538-518db5eb625b.png)
 
 
