@@ -5,7 +5,7 @@ Project: Sprint 6 – The startup <br>
 Opdrachtgever: Dutchies Abroad Internship <br>
 Versie 1.0
 ## Contactgegevens
-Malika +31 0623525198
+Malika +31 06********
 ## Achtergrondinformatie
 Dutchies Abroad Internship is een bedrijf die stages voor studenten regelt in
 het buitenland. De website die nu gebruik wordt is gemaakt met Wix.
